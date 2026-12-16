@@ -62,6 +62,7 @@
 
 ## x402 Apps
 - [ad-402](https://ad402.vercel.app/) - Ad Publishers receive payments instantly using x402 protocol.
+- [PaidByBots](https://paidbybots.com/) - Directory and MCP server for finding paid API endpoints that agents pay per call over x402, with a free check of whether an endpoint returns a valid HTTP 402 before paying.
 - [rumourx402](https://www.rumourx402.com/) - Access curated crypto rumours from Rumour.app via micropayments using the x402 protocol.
 
 ## Explorers
