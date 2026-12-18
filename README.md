@@ -62,6 +62,7 @@
 
 ## x402 Apps
 - [ad-402](https://ad402.vercel.app/) - Ad Publishers receive payments instantly using x402 protocol.
+- [Rolenod](https://rolenod.com) - Catalog of 10 pay-per-call x402 APIs for AI agents (70 endpoints, USDC on Base), with an open-source MCP server, CLI and TypeScript client ([x402-agent-tools](https://github.com/Csababoss-ai/x402-agent-tools)) and free x402 browser tools.
 - [rumourx402](https://www.rumourx402.com/) - Access curated crypto rumours from Rumour.app via micropayments using the x402 protocol.
 
 ## Explorers
