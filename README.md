@@ -61,6 +61,7 @@
 - [ERC-8048](https://github.com/ethereum/ERCs/pull/1259/) - Updated ERC to ERC-8041, enabling trustless AI agents, proof of personhood, and custom metadata.
 
 ## x402 Apps
+- [Sipiteno](https://sipiteno.com/x402-tools) - 655 pay-per-call x402 APIs for AI agents (pre-checks, compliance, verification; USDC on Base/BSC + MPP Tempo; free preview on every tool).
 - [ad-402](https://ad402.vercel.app/) - Ad Publishers receive payments instantly using x402 protocol.
 - [rumourx402](https://www.rumourx402.com/) - Access curated crypto rumours from Rumour.app via micropayments using the x402 protocol.
 
